@@ -4,7 +4,7 @@
 
 このページは、アドオンに入っている翻訳辞書の全項目です。英語の画面で見た言葉が日本語で何になるか（またはその逆）を調べるときに使ってください。
 
-<div class="ms-tr-search"><i class="bi bi-search"></i><input id="trFilter" type="search" placeholder="英語・日本語で絞り込む（例：Opacity、影）" autocomplete="off"><span id="trCount">2739 語</span></div>
+<div class="ms-tr-search"><i class="bi bi-search"></i><input id="trFilter" type="search" placeholder="英語・日本語で絞り込む（例：Opacity、影）" autocomplete="off"><span id="trCount">2771 語</span></div>
 
 ## <i class="bi bi-sliders2"></i> シェーダーの項目 <span class="en">Shader parameters</span>
 
@@ -1191,7 +1191,7 @@
 
 </details>
 
-<details class="ms-tr" markdown><summary>口 <small>147 語</small></summary>
+<details class="ms-tr" markdown><summary>口 <small>179 語</small></summary>
 
 <table class="ms-tr-table"><thead><tr><th>English</th><th>日本語</th></tr></thead><tbody>
 <tr><td>Manga Mouth</td><td>口</td></tr>
@@ -1330,6 +1330,38 @@
 <tr><td>Lower Teeth Ctrl</td><td>下の歯のコントローラー</td></tr>
 <tr><td>Upper Teeth Linked</td><td>上の歯を連携中</td></tr>
 <tr><td>Lower Teeth Linked</td><td>下の歯を連携中</td></tr>
+<tr><td>Switch to Shader Mouth</td><td>シェーダー方式に切り替え</td></tr>
+<tr><td>Draw the teeth and the tongue on the mouth mesh itself (no inside meshes and no face mask). Colors are kept; the inside meshes, their shape settings and rig links are removed</td><td>歯と舌を口のメッシュに直接描く方式にします（奥のメッシュと顔の穴あけは不要になります）。色は引き継ぎます。奥のメッシュと、その形の設定・リグの連動は消えます</td></tr>
+<tr><td>The mouth asset is old. Update Manga Toon Mouth.blend</td><td>口のアセットが古い版です。Manga Toon Mouth.blend を更新してください</td></tr>
+<tr><td>Parts of the old mouth remain</td><td>前の方式の部品が残っています</td></tr>
+<tr><td>Remove Old Parts</td><td>前の部品を削除</td></tr>
+<tr><td>Teeth Curve</td><td>奥行きカーブ</td></tr>
+<tr><td>Upper Height</td><td>高さ</td></tr>
+<tr><td>Lower Height</td><td>高さ</td></tr>
+<tr><td>Upper Arch</td><td>アーチ</td></tr>
+<tr><td>Lower Arch</td><td>アーチ</td></tr>
+<tr><td>Upper Slant</td><td>傾き</td></tr>
+<tr><td>Lower Slant</td><td>傾き</td></tr>
+<tr><td>Upper Bend</td><td>歯先の反り</td></tr>
+<tr><td>Lower Bend</td><td>歯先の反り</td></tr>
+<tr><td>Upper X</td><td>左右</td></tr>
+<tr><td>Lower X</td><td>左右</td></tr>
+<tr><td>Upper Forward</td><td>前後</td></tr>
+<tr><td>Lower Forward</td><td>前後</td></tr>
+<tr><td>Teeth Width</td><td>歯の列の幅</td></tr>
+<tr><td>Teeth Curve</td><td>奥行きカーブ</td></tr>
+<tr><td>Thickness Down</td><td>厚みを下へずらす</td></tr>
+<tr><td>Thickness Color</td><td>厚みの色</td></tr>
+<tr><td>Lip Shadow</td><td>唇の影</td></tr>
+<tr><td>Lip Shadow Size</td><td>唇の影の幅</td></tr>
+<tr><td>Shadow Distance</td><td>影の距離</td></tr>
+<tr><td>Camera Follow</td><td>カメラ追従</td></tr>
+<tr><td>Tongue Up Down</td><td>舌 上下</td></tr>
+<tr><td>Tongue Back</td><td>舌 前後（奥へ）</td></tr>
+<tr><td>Tongue Width</td><td>舌の幅</td></tr>
+<tr><td>Tongue Side Color</td><td>舌の縁の色</td></tr>
+<tr><td>Inside Depth</td><td>口の中の奥行き</td></tr>
+<tr><td>Throat Up Down</td><td>喉 上下</td></tr>
 <tr><td>Tongue Linked</td><td>舌を連携中</td></tr>
 <tr><td>Corner Left Ctrl</td><td>口角 左のコントローラー</td></tr>
 <tr><td>Corner Right Ctrl</td><td>口角 右のコントローラー</td></tr>

@@ -180,58 +180,65 @@ See [Material Reference › Manga Toon Eye](../spec/mte.md) for how each value c
 <div class="ms-grid2" markdown>
 <figure class="ms-shot" markdown>
 ![Mouth panel](../assets/img/ui/panel_mouth.webp)
-<figcaption>Material › Mouth</figcaption>
+<figcaption>Sidebar › Material › Manga Mouth</figcaption>
 </figure>
 <div markdown>
-An anime mouth: a flat card stuck to the face surface becomes the shape of the mouth itself. The inside of the mouth shows a throat, tongue and teeth with depth.
+An anime mouth: put a mouth-shaped mesh on the face, and teeth, tongue and throat are drawn inside it with depth. The interior is drawn **by the shader alone**, so no extra meshes are needed behind it.
 
-**Shaping the mouth**
+**Making a mouth**
 
-There are no shape presets. **The shape of the mouth card (mesh) is the shape of the mouth.**
+1. Place a mouth-shaped flat mesh in front of the face, select it and click "Apply Manga Toon Mouth"
+2. Set the face object under "Face" and click "Snap to Face". The mouth follows the face surface
+3. Adjust the teeth, tongue and shadows in Properties › Material › Manga Toon Mouth
 
-- Select the mouth object, enter Edit Mode and move the vertices to shape it (the mouth appears inside the UV square)
-- To open or close the mouth, deform the mouth card itself (Edit Mode, shape keys, an armature, etc.). The teeth and tongue follow bones with "Rig Link" below
-- Adjust the mouth cavity (depth, width, height) and the corners of the outline in "Mouth Shape" in the Sidebar
+**Mouth shape**
 
-| Item | What it does |
-|---|---|
-| Shape | The mouth card mesh itself. Move its vertices in Edit Mode |
-| Inside | Add or remove it with geometry. Depth, width and height of the cavity |
-| Teeth | Teeth Style (Solid, Square, Round, Jagged); height, width, position and rotation (forward/back, left/right, front) for the upper and lower teeth |
-| Placement | Stick it to the face surface, show through the face with a mask |
-| Rig Link | Move the teeth and tongue with bones (see "Rig Link · Mouth Inside" below) |
+**The shape of the mouth mesh is the shape of the mouth.** The teeth and tongue never go outside it.
+
+- Move the vertices in Edit Mode to shape it
+- To open or close the mouth, deform the mesh itself (shape keys, an armature, etc.). The teeth and tongue stay in place, and you see more of them as it opens
+- To move the teeth or tongue as well, add keyframes or drivers to their values
 </div>
 </div>
 
-### Rig Link · Mouth Inside
+### Teeth · Tongue · Shadow
 
-<div class="ms-rig3 ms-rig3-wide" markdown>
-<figure class="ms-rig-demo" markdown>
-<img src="../../assets/img/ui/rig_mouth_demo.webp" alt="The jaw bone moves the mouth and teeth" style="border:3px solid var(--ms-ink)">
-<figcaption>The upper teeth, lower teeth and tongue linked to bones, with the jaw bone opening and closing. It works with bones of any rig, such as Rigify or Auto-Rig Pro. The mouth card opens with a shape key driven by the jaw bone</figcaption>
-</figure>
+<div class="ms-grid2" markdown>
 <figure class="ms-shot" markdown>
-![Rig Link for the mouth inside](../assets/img/ui/rig_mouth.webp)
-<figcaption>Properties › Material › Manga Toon Mouth › Rig Link</figcaption>
+![Mouth material panel](../assets/img/ui/panel_mouth_paint.webp)
+<figcaption>Properties › Material › Manga Toon Mouth</figcaption>
 </figure>
 <div markdown>
-Link the **teeth and tongue** inside the mouth to bones of your rig (or to objects) so they follow the jaw and tongue bones.
-
-The bones pass on their motion relative to the pose you had when you clicked "Set Current Pose as Rest". After linking, click it once with the mouth closed in a neutral pose.
-</div>
-</div>
-
-<div class="ms-rig-table" markdown>
-
 | Item | What it does |
 |---|---|
-| Upper Teeth / Lower Teeth / Tongue | The object that moves each part. When you pick an armature, choose the bone in the field below |
-| Parent | What the motion is measured from (the head, etc.). Empty = automatic (a bone such as head in the same armature → the parent of the empty → the parent of the mouth) |
-| Rig Strength | How much of the bone motion is passed on (1 = the same amount) |
-| Follow Mouth Shape | The teeth and tongue also move when the mouth card changes shape (opening, closing, etc.). Off = they stay where they are in the rest shape |
-| Set Current Pose as Rest | Takes the current pose and mouth shape as the rest position of the teeth and tongue |
-| × | Stops the rig link |
+| Upper Teeth / Lower Teeth | On/off, height, arch, slant, bend, left/right, forward/back |
+| Teeth Shape | Row width, depth curve, number of teeth, gaps, line width |
+| Teeth Thickness | Thickness at the edge of the teeth, and its color |
+| Drop Shadow | Lip shadow, shadow of the teeth, distance, softness, Camera Follow |
+| Tongue | On/off, up/down, forward/back, width, thickness, length, color |
+| Inside | Interior color and depth; throat color, size and position |
+| Shading | Brightness, Light Shading, vertical and horizontal flip |
 
+!!! bubble "One solid strip of teeth"
+    Set **Gap Width** in Teeth Shape to 0 to remove the lines between the teeth.
 </div>
+</div>
+
+### Mouths made with the previous (geometry) method
+
+If a mouth has a Geometry Nodes interior, click **Switch to Shader Mouth** in the material panel to convert it. The colors are kept; the meshes behind the mouth, the teeth shape settings and the rig links of the teeth and tongue are removed.
+
+??? note "Rig Link, if you keep the previous method"
+
+    With the previous method, the teeth and tongue can be linked to bones of your rig (or to objects). Click "Set Current Pose as Rest" once with the mouth closed in a neutral pose.
+
+    | Item | What it does |
+    |---|---|
+    | Upper Teeth / Lower Teeth / Tongue | The object that moves each part. When you pick an armature, choose the bone in the field below |
+    | Parent | What the motion is measured from (the head, etc.). Empty = automatic (a bone such as head in the same armature → the parent of the empty → the parent of the mouth) |
+    | Rig Strength | How much of the bone motion is passed on (1 = the same amount) |
+    | Follow Mouth Shape | The teeth and tongue also move when the mouth card changes shape (opening, closing, etc.). Off = they stay where they are in the rest shape |
+    | Set Current Pose as Rest | Takes the current pose and mouth shape as the rest position of the teeth and tongue |
+    | × | Stops the rig link |
 
 See [Material Reference › Manga Toon Mouth](../spec/mtm.md) for how each value changes the look.

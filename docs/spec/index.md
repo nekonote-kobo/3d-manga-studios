@@ -7,7 +7,7 @@
 <a class="ms-tile" href="flat.html"><img src="../assets/img/tones/flat_ami.webp" alt="" style="object-fit:contain;background:#919191"><b>Manga Tone Flat</b>色の欄に入れる平らなスクリーントーン（10種）</a>
 <a class="ms-tile" href="shaded.html"><img src="../assets/img/tones/shaded_ami.webp" alt="" style="object-fit:contain;background:#919191"><b>Manga Tone Shaded</b>ライトで濃さが変わる陰影付きのトーン（9種）</a>
 <a class="ms-tile" href="mte.html"><img src="../assets/img/spec/mte_hero.webp" alt="" style="object-fit:contain;background:#3a3a3a"><b>MTE · Manga Toon Eye</b>奥行きのある目（虹彩・瞳孔・ハイライト）</a>
-<a class="ms-tile" href="mtm.html"><img src="../assets/img/spec/mtm_demo.webp" alt="" style="background:#000"><b>MTM · Manga Toon Mouth</b>口の板ポリと、口の中のジオメトリ</a>
+<a class="ms-tile" href="mtm.html"><img src="../assets/img/spec/mtm_demo.webp" alt="" style="background:#000"><b>MTM · Manga Toon Mouth</b>口のメッシュに、歯・舌・奥行きをシェーダーで描く</a>
 <a class="ms-tile" href="mtb.html"><img src="../assets/img/spec/mtb_hero.webp" alt=""><b>MTB · Manga Toon Backgrounds</b>背景ワールド「空」（画風・時間帯・雲）</a>
 <a class="ms-tile" href="mtg.html"><img src="../assets/img/spec/mtg_hero.webp" alt="" style="object-fit:cover"><b>MTG · Manga Toon Ground</b>地面に落ちる影・テクスチャ・AO・端の消し方</a>
 <a class="ms-tile" href="mtfx.html"><img src="../assets/img/fx/fx_explosion.webp" alt="" style="background:#222"><b>MTFX · Manga Toon Effects</b>集中線・火花などの前景・背景エフェクト</a>
@@ -24,7 +24,7 @@
 | — | Manga Tone Flat | 色の欄に入れる平らなスクリーントーン | [一覧を見る](./flat.md) |
 | — | Manga Tone Shaded | ライトで濃さが変わる陰影付きのトーン | [一覧を見る](./shaded.md) |
 | **MTE** | Manga Toon Eye | 奥行きのある目（虹彩・瞳孔・ハイライト） | [仕様を見る](./mte.md) |
-| **MTM** | Manga Toon Mouth | 口の板ポリと、口の中のジオメトリ | [仕様を見る](./mtm.md) |
+| **MTM** | Manga Toon Mouth | 口のメッシュに、歯・舌・奥行きをシェーダーで描く | [仕様を見る](./mtm.md) |
 | **MTB** | Manga Toon Backgrounds | 背景ワールド「空」（画風・時間帯・雲） | [仕様を見る](./mtb.md) |
 | **MTG** | Manga Toon Ground | 地面に落ちる影・テクスチャ・AO・端の消し方 | [仕様を見る](./mtg.md) |
 | **MTFX** | Manga Toon Effects | 集中線・火花などの前景・背景エフェクト | [仕様を見る](./mtfx.md) |

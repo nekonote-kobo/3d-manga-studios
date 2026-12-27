@@ -7,7 +7,7 @@ Every 3D Manga Studios material goes into a material in the same simple form: on
 <a class="ms-tile" href="flat.html"><img src="../../assets/img/tones/flat_ami.webp" alt="" style="object-fit:contain;background:#919191"><b>Manga Tone Flat</b>Flat screentones you drop into a color field (10 types)</a>
 <a class="ms-tile" href="shaded.html"><img src="../../assets/img/tones/shaded_ami.webp" alt="" style="object-fit:contain;background:#919191"><b>Manga Tone Shaded</b>Shaded tones whose density changes with the lights (9 types)</a>
 <a class="ms-tile" href="mte.html"><img src="../../assets/img/spec/mte_hero.webp" alt="" style="object-fit:contain;background:#3a3a3a"><b>MTE · Manga Toon Eye</b>Eyes with depth (iris, pupil, highlights)</a>
-<a class="ms-tile" href="mtm.html"><img src="../../assets/img/spec/mtm_demo.webp" alt="" style="background:#000"><b>MTM · Manga Toon Mouth</b>The mouth plane and the geometry inside the mouth</a>
+<a class="ms-tile" href="mtm.html"><img src="../../assets/img/spec/mtm_demo.webp" alt="" style="background:#000"><b>MTM · Manga Toon Mouth</b>Teeth, tongue and depth drawn on the mouth mesh by the shader</a>
 <a class="ms-tile" href="mtb.html"><img src="../../assets/img/spec/mtb_hero.webp" alt=""><b>MTB · Manga Toon Backgrounds</b>The "Sky" background World (art style, time of day, clouds)</a>
 <a class="ms-tile" href="mtg.html"><img src="../../assets/img/spec/mtg_hero.webp" alt="" style="object-fit:cover"><b>MTG · Manga Toon Ground</b>Shadows cast on the ground, texture, AO and edge fade</a>
 <a class="ms-tile" href="mtfx.html"><img src="../../assets/img/fx/fx_explosion.webp" alt="" style="background:#222"><b>MTFX · Manga Toon Effects</b>Foreground and background effects such as focus lines and sparks</a>
@@ -24,7 +24,7 @@ Each asset in the add-on has the name and abbreviation below. The abbreviations 
 | — | Manga Tone Flat | Flat screentones you drop into a color field | [View list](./flat.md) |
 | — | Manga Tone Shaded | Shaded tones whose density changes with the lights | [View list](./shaded.md) |
 | **MTE** | Manga Toon Eye | Eyes with depth (iris, pupil, highlights) | [View spec](./mte.md) |
-| **MTM** | Manga Toon Mouth | The mouth plane and the geometry inside the mouth | [View spec](./mtm.md) |
+| **MTM** | Manga Toon Mouth | Teeth, tongue and depth drawn on the mouth mesh by the shader | [View spec](./mtm.md) |
 | **MTB** | Manga Toon Backgrounds | The "Sky" background World (art style, time of day, clouds) | [View spec](./mtb.md) |
 | **MTG** | Manga Toon Ground | Shadows cast on the ground, texture, AO and edge fade | [View spec](./mtg.md) |
 | **MTFX** | Manga Toon Effects | Foreground and background effects such as focus lines and sparks | [View spec](./mtfx.md) |
