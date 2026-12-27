@@ -26,7 +26,7 @@
       
       
       <link rel="icon" href="../assets/img/icon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -34,10 +34,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -60,7 +60,7 @@
     
       <link rel="stylesheet" href="../stylesheets/extra.css?v=ab07f21c">
     
-    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -896,10 +896,21 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#rig-link-mouth-inside" class="md-nav__link">
+  <a href="#teeth-tongue-shadow" class="md-nav__link">
     <span class="md-ellipsis">
       
-        リグ連携（口の中） Rig Link · Mouth Inside
+        歯・舌・影の調整 Teeth · Tongue · Shadow
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        前の方式（ジオメトリ）の口
       
     </span>
   </a>
@@ -1884,10 +1895,21 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#rig-link-mouth-inside" class="md-nav__link">
+  <a href="#teeth-tongue-shadow" class="md-nav__link">
     <span class="md-ellipsis">
       
-        リグ連携（口の中） Rig Link · Mouth Inside
+        歯・舌・影の調整 Teeth · Tongue · Shadow
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        前の方式（ジオメトリ）の口
       
     </span>
   </a>
@@ -2314,17 +2336,32 @@
 <div class="ms-grid2">
 <figure class="ms-shot">
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/img/ui/panel_mouth.webp" data-desc-position="bottom"><img alt="口のパネル" src="../assets/img/ui/panel_mouth.webp"></a></p>
-<figcaption>マテリアル › 口</figcaption>
+<figcaption>サイドバー › マテリアル › 口</figcaption>
 </figure>
 <div>
-<p>顔の面にくっつく板ポリが、そのまま口の形になるアニメ口です。口の中は、奥行きのある喉・舌・歯として見せます。</p>
-<p><strong>口の形の作り方</strong></p>
-<p>形のプリセットはなく、<strong>口の板（メッシュ）の形がそのまま口の形</strong>になります。</p>
+<p>口の形をしたメッシュを顔に置くと、その中に歯・舌・喉が奥行き付きで描かれるアニメ口です。口の中は<strong>シェーダーだけ</strong>で描くので、奥に別のメッシュは要りません。</p>
+<p><strong>口の作り方</strong></p>
+<ol>
+<li>口の形の板（メッシュ）を顔の前に置いて選び、「Manga Toon Mouth を適用」を押します</li>
+<li>「顔」に顔のオブジェクトを入れ、「顔の面にくっつける」を押します。口が顔の面に沿います</li>
+<li>歯・舌・影は、プロパティ › マテリアル › Manga Toon Mouth で調整します</li>
+</ol>
+<p><strong>口の形</strong></p>
+<p><strong>口のメッシュの形が、そのまま口の形</strong>になります。歯や舌は、メッシュの外には出ません。</p>
 <ul>
-<li>口のオブジェクトを選んで編集モードに入り、頂点を動かして形を作ります（UV の四角の中が口になります）</li>
-<li>開け閉めは、口の板そのものを変形させて作ります（編集モード・シェイプキー・アーマチュアなど）。歯と舌は下の「リグ連携」でボーンについてきます</li>
-<li>口の中の空洞（奥行き・幅・高さ）と、輪郭の角はサイドバーの「口の形」で調整します</li>
+<li>形は、編集モードで頂点を動かして作ります</li>
+<li>開け閉めは、口のメッシュそのものを変形させます（シェイプキー・アーマチュアなど）。歯と舌は元の位置に残り、開いた分だけ見えます</li>
+<li>歯や舌も動かしたいときは、各項目の値にキーフレームやドライバーを付けます</li>
 </ul>
+</div>
+</div>
+<h3 id="teeth-tongue-shadow">歯・舌・影の調整 <span class="en">Teeth · Tongue · Shadow</span></h3>
+<div class="ms-grid2">
+<figure class="ms-shot">
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/img/ui/panel_mouth_paint.webp" data-desc-position="bottom"><img alt="口のマテリアルのパネル" src="../assets/img/ui/panel_mouth_paint.webp"></a></p>
+<figcaption>プロパティ › マテリアル › Manga Toon Mouth</figcaption>
+</figure>
+<div>
 <table>
 <thead>
 <tr>
@@ -2334,45 +2371,46 @@
 </thead>
 <tbody>
 <tr>
-<td>形</td>
-<td>口の板のメッシュそのもの。編集モードで頂点を動かす</td>
+<td>上の歯・下の歯</td>
+<td>オン／オフ、高さ、アーチ、傾き、歯先の反り、左右、前後</td>
 </tr>
 <tr>
-<td>口の中</td>
-<td>ジオメトリで足す／外す。空洞の奥行き・幅・高さ</td>
+<td>歯の形</td>
+<td>歯の列の幅、奥行きカーブ、歯の数、すき間、線の太さ</td>
 </tr>
 <tr>
-<td>歯</td>
-<td>歯のスタイル（一枚板・四角・丸・ギザ）、上下それぞれの高さ・幅・位置・回転（前後・左右・正面）</td>
+<td>歯の厚さ</td>
+<td>歯先の厚みと、その色</td>
 </tr>
 <tr>
-<td>配置</td>
-<td>顔の面にくっつける、顔をマスクで透かす</td>
+<td>ドロップシャドウ</td>
+<td>唇の影、歯が落とす影、距離、ぼかし、カメラ追従</td>
 </tr>
 <tr>
-<td>リグ連携</td>
-<td>歯と舌をボーンで動かす（下の「リグ連携（口の中）」）</td>
+<td>舌</td>
+<td>オン／オフ、上下、前後、幅、厚さ、長さ、色</td>
+</tr>
+<tr>
+<td>内側</td>
+<td>口の中の色と奥行き、喉の色・大きさ・位置</td>
+</tr>
+<tr>
+<td>シェーディング</td>
+<td>輝度、ライトの陰影、上下・左右の反転</td>
 </tr>
 </tbody>
 </table>
+<div class="admonition bubble">
+<p class="admonition-title">一枚の歯にする</p>
+<p>「歯の形」の<strong>すき間の太さ</strong>を 0 にすると、境目のない一枚の歯になります。</p>
 </div>
 </div>
-<h3 id="rig-link-mouth-inside">リグ連携（口の中） <span class="en">Rig Link · Mouth Inside</span></h3>
-<div class="ms-rig3 ms-rig3-wide">
-<figure class="ms-rig-demo">
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/img/ui/rig_mouth_demo.webp" data-desc-position="bottom"><img src="../assets/img/ui/rig_mouth_demo.webp" alt="jaw ボーンで口と歯が動く様子" style="border:3px solid var(--ms-ink)"></a></p>
-<figcaption>上の歯・下の歯・舌をボーンにつないで、あごのボーンを開け閉めしたところ。Rigify・Auto-Rig Pro など、どのリグのボーンにもつなげます。口の板の開閉は、あごのボーンにドライバーでつないだシェイプキーで動かしています</figcaption>
-</figure>
-<figure class="ms-shot">
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/img/ui/rig_mouth.webp" data-desc-position="bottom"><img alt="口の中のリグ連携" src="../assets/img/ui/rig_mouth.webp"></a></p>
-<figcaption>プロパティ › マテリアル › Manga Toon Mouth › リグ連携</figcaption>
-</figure>
-<div>
-<p>口の中の<strong>歯と舌</strong>をリグのボーン（またはオブジェクト）につなぎ、あごや舌のボーンの動きについてこさせます。</p>
-<p>ボーンの動きは「今の姿勢を基準にする」を押したときのポーズからの差で伝わります。リグに付けたら、口を閉じた普通の姿勢で一度押してください。</p>
 </div>
-</div>
-<div class="ms-rig-table">
+<h3 id="_2">前の方式（ジオメトリ）の口</h3>
+<p>口の中をジオメトリノードで作っていた前の方式の口は、マテリアルのパネルの「<strong>シェーダー方式に切り替え</strong>」で今の方式に変えられます。色は引き継ぎますが、奥のメッシュ・歯の形の設定・歯と舌のリグ連携はなくなります。</p>
+<details class="note">
+<summary>切り替えずに使うときのリグ連携</summary>
+<p>前の方式の口では、歯と舌をリグのボーン（またはオブジェクト）につなげます。口を閉じた普通の姿勢で「今の姿勢を基準にする」を一度押してから使ってください。</p>
 <table>
 <thead>
 <tr>
@@ -2407,7 +2445,7 @@
 </tr>
 </tbody>
 </table>
-</div>
+</details>
 <p>数値を変えたときの見た目は <a href="../spec/mtm.html">マテリアル仕様 › Manga Toon Mouth</a> にあります。</p>
 
 
@@ -2526,14 +2564,14 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.indexes", "navigation.top", "navigation.footer", "navigation.instant", "toc.follow", "search.suggest", "search.highlight", "content.tabs.link"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u30b3\u30d4\u30fc\u3057\u307e\u3057\u305f", "clipboard.copy": "\u30af\u30ea\u30c3\u30d7\u30dc\u30fc\u30c9\u3078\u30b3\u30d4\u30fc", "search.result.more.one": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3082\u30461\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.more.other": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3042\u3068#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.none": "\u4f55\u3082\u898b\u3064\u304b\u308a\u307e\u305b\u3093\u3067\u3057\u305f", "search.result.one": "1\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.other": "#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.placeholder": "\u691c\u7d22\u30ad\u30fc\u30ef\u30fc\u30c9\u3092\u5165\u529b\u3057\u3066\u304f\u3060\u3055\u3044", "search.result.term.missing": "\u691c\u7d22\u306b\u542b\u307e\u308c\u306a\u3044", "select.version": "\u30d0\u30fc\u30b8\u30e7\u30f3\u5207\u308a\u66ff\u3048"}, "version": {"default": "latest", "provider": "mike"}}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.indexes", "navigation.top", "navigation.footer", "navigation.instant", "toc.follow", "search.suggest", "search.highlight", "content.tabs.link"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u30b3\u30d4\u30fc\u3057\u307e\u3057\u305f", "clipboard.copy": "\u30af\u30ea\u30c3\u30d7\u30dc\u30fc\u30c9\u3078\u30b3\u30d4\u30fc", "search.result.more.one": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3082\u30461\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.more.other": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3042\u3068#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.none": "\u4f55\u3082\u898b\u3064\u304b\u308a\u307e\u305b\u3093\u3067\u3057\u305f", "search.result.one": "1\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.other": "#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.placeholder": "\u691c\u7d22\u30ad\u30fc\u30ef\u30fc\u30c9\u3092\u5165\u529b\u3057\u3066\u304f\u3060\u3055\u3044", "search.result.term.missing": "\u691c\u7d22\u306b\u542b\u307e\u308c\u306a\u3044", "select.version": "\u30d0\u30fc\u30b8\u30e7\u30f3\u5207\u308a\u66ff\u3048"}, "version": {"default": "latest", "provider": "mike"}}</script>
     
     
-      <script src="../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="../javascripts/dfdemo.js?v=cac9751f"></script>
       
-        <script src="../javascripts/extra.js?v=df3d2f59"></script>
+        <script src="../javascripts/extra.js?v=02839c2f"></script>
       
     
   

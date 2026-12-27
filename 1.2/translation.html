@@ -26,7 +26,7 @@
       
       
       <link rel="icon" href="assets/img/icon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -34,10 +34,10 @@
       
     
     
-      <link rel="stylesheet" href="assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -60,7 +60,7 @@
     
       <link rel="stylesheet" href="stylesheets/extra.css?v=ab07f21c">
     
-    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -1739,7 +1739,7 @@
 <h1 id="_1"><i class="bi bi-translate"></i> 翻訳辞書</h1>
 <p>3D Manga Studios は Blender の翻訳機能を使って、日本語と英語に対応しています。Blender のインターフェースの言語（プリファレンス › インターフェース › 翻訳）に合わせて、ボタン・メッセージ・説明文と、シェーダーの項目名が自動で切り替わります。</p>
 <p>このページは、アドオンに入っている翻訳辞書の全項目です。英語の画面で見た言葉が日本語で何になるか（またはその逆）を調べるときに使ってください。</p>
-<div class="ms-tr-search"><i class="bi bi-search"></i><input id="trFilter" type="search" placeholder="英語・日本語で絞り込む（例：Opacity、影）" autocomplete="off"><span id="trCount">2739 語</span></div>
+<div class="ms-tr-search"><i class="bi bi-search"></i><input id="trFilter" type="search" placeholder="英語・日本語で絞り込む（例：Opacity、影）" autocomplete="off"><span id="trCount">2771 語</span></div>
 
 <h2 id="shader-parameters"><i class="bi bi-sliders2"></i> シェーダーの項目 <span class="en">Shader parameters</span></h2>
 <p>マテリアルの仕様ページに出てくる項目名です。</p>
@@ -4478,8 +4478,8 @@
 <td>外しました: {count} 個のオブジェクト</td>
 </tr>
 <tr>
-<td names="names">Distortion Fix:</td>
-<td names="names">歪み補正:</td>
+<td names="">Distortion Fix:</td>
+<td names="">歪み補正:</td>
 </tr>
 <tr>
 <td>Distortion Fix: {count} object(s) / {name}</td>
@@ -4695,16 +4695,16 @@
 <td>一覧で外す行（コレクションか、単体で登録したオブジェクト）を選択してください</td>
 </tr>
 <tr>
-<td name="name">Already registered:</td>
-<td name="name">既に登録済み:</td>
+<td name="">Already registered:</td>
+<td name="">既に登録済み:</td>
 </tr>
 <tr>
-<td error="error">Cannot select (it may be outside the view layer):</td>
-<td error="error">選択できません（ビューレイヤー外の可能性）:</td>
+<td error="">Cannot select (it may be outside the view layer):</td>
+<td error="">選択できません（ビューレイヤー外の可能性）:</td>
 </tr>
 <tr>
-<td names="names">. Skipped:</td>
-<td names="names">。対象外:</td>
+<td names="">. Skipped:</td>
+<td names="">。対象外:</td>
 </tr>
 <tr>
 <td>(skipped: {names})</td>
@@ -6209,8 +6209,8 @@
 <td>3D Manga Studios: ノードグループ「{name}」を読み込めません。</td>
 </tr>
 <tr>
-<td path="path">The asset is outdated or broken:</td>
-<td path="path">アセットが古いか壊れています:</td>
+<td path="">The asset is outdated or broken:</td>
+<td path="">アセットが古いか壊れています:</td>
 </tr>
 <tr>
 <td>{file} is missing from the {folder} folder of the add-on</td>
@@ -6304,7 +6304,7 @@
 </table>
 </details>
 <details class="ms-tr">
-<summary>口 <small>147 語</small></summary>
+<summary>口 <small>179 語</small></summary>
 <table class="ms-tr-table">
 <thead>
 <tr>
@@ -6856,6 +6856,134 @@
 <tr>
 <td>Lower Teeth Linked</td>
 <td>下の歯を連携中</td>
+</tr>
+<tr>
+<td>Switch to Shader Mouth</td>
+<td>シェーダー方式に切り替え</td>
+</tr>
+<tr>
+<td>Draw the teeth and the tongue on the mouth mesh itself (no inside meshes and no face mask). Colors are kept; the inside meshes, their shape settings and rig links are removed</td>
+<td>歯と舌を口のメッシュに直接描く方式にします（奥のメッシュと顔の穴あけは不要になります）。色は引き継ぎます。奥のメッシュと、その形の設定・リグの連動は消えます</td>
+</tr>
+<tr>
+<td>The mouth asset is old. Update Manga Toon Mouth.blend</td>
+<td>口のアセットが古い版です。Manga Toon Mouth.blend を更新してください</td>
+</tr>
+<tr>
+<td>Parts of the old mouth remain</td>
+<td>前の方式の部品が残っています</td>
+</tr>
+<tr>
+<td>Remove Old Parts</td>
+<td>前の部品を削除</td>
+</tr>
+<tr>
+<td>Teeth Curve</td>
+<td>奥行きカーブ</td>
+</tr>
+<tr>
+<td>Upper Height</td>
+<td>高さ</td>
+</tr>
+<tr>
+<td>Lower Height</td>
+<td>高さ</td>
+</tr>
+<tr>
+<td>Upper Arch</td>
+<td>アーチ</td>
+</tr>
+<tr>
+<td>Lower Arch</td>
+<td>アーチ</td>
+</tr>
+<tr>
+<td>Upper Slant</td>
+<td>傾き</td>
+</tr>
+<tr>
+<td>Lower Slant</td>
+<td>傾き</td>
+</tr>
+<tr>
+<td>Upper Bend</td>
+<td>歯先の反り</td>
+</tr>
+<tr>
+<td>Lower Bend</td>
+<td>歯先の反り</td>
+</tr>
+<tr>
+<td>Upper X</td>
+<td>左右</td>
+</tr>
+<tr>
+<td>Lower X</td>
+<td>左右</td>
+</tr>
+<tr>
+<td>Upper Forward</td>
+<td>前後</td>
+</tr>
+<tr>
+<td>Lower Forward</td>
+<td>前後</td>
+</tr>
+<tr>
+<td>Teeth Width</td>
+<td>歯の列の幅</td>
+</tr>
+<tr>
+<td>Teeth Curve</td>
+<td>奥行きカーブ</td>
+</tr>
+<tr>
+<td>Thickness Down</td>
+<td>厚みを下へずらす</td>
+</tr>
+<tr>
+<td>Thickness Color</td>
+<td>厚みの色</td>
+</tr>
+<tr>
+<td>Lip Shadow</td>
+<td>唇の影</td>
+</tr>
+<tr>
+<td>Lip Shadow Size</td>
+<td>唇の影の幅</td>
+</tr>
+<tr>
+<td>Shadow Distance</td>
+<td>影の距離</td>
+</tr>
+<tr>
+<td>Camera Follow</td>
+<td>カメラ追従</td>
+</tr>
+<tr>
+<td>Tongue Up Down</td>
+<td>舌 上下</td>
+</tr>
+<tr>
+<td>Tongue Back</td>
+<td>舌 前後（奥へ）</td>
+</tr>
+<tr>
+<td>Tongue Width</td>
+<td>舌の幅</td>
+</tr>
+<tr>
+<td>Tongue Side Color</td>
+<td>舌の縁の色</td>
+</tr>
+<tr>
+<td>Inside Depth</td>
+<td>口の中の奥行き</td>
+</tr>
+<tr>
+<td>Throat Up Down</td>
+<td>喉 上下</td>
 </tr>
 <tr>
 <td>Tongue Linked</td>
@@ -7943,19 +8071,19 @@
 <td>[{module}] Blender {version} LTS 以降が必要です（現在 {current}）。推奨は Blender 5.2 LTS です。</td>
 </tr>
 <tr>
-<td name="name">Thumbnail set:</td>
-<td name="name">サムネイルを設定しました:</td>
+<td name="">Thumbnail set:</td>
+<td name="">サムネイルを設定しました:</td>
 </tr>
 <tr>
-<td name="name">Deleted:</td>
-<td name="name">削除しました:</td>
+<td name="">Deleted:</td>
+<td name="">削除しました:</td>
 </tr>
 <tr>
-<td name="name">File not found:</td>
-<td name="name">ファイルが見つかりません:</td>
+<td name="">File not found:</td>
+<td name="">ファイルが見つかりません:</td>
 </tr>
 <tr>
-<td folder="folder">{count} thumbnails:</td>
+<td folder="">{count} thumbnails:</td>
 <td>サムネイル {count} 件: {folder}</td>
 </tr>
 <tr>
@@ -7991,8 +8119,8 @@
 <td>線を黒に戻しました（{causes}）</td>
 </tr>
 <tr>
-<td name="name">Saved:</td>
-<td name="name">保存しました:</td>
+<td name="">Saved:</td>
+<td name="">保存しました:</td>
 </tr>
 <tr>
 <td>Boil Frame</td>
@@ -8083,12 +8211,12 @@
 <td>{source} → {target}: {count} 個のオブジェクト</td>
 </tr>
 <tr>
-<td name="name">Preset not found:</td>
-<td name="name">プリセットが見つかりません:</td>
+<td name="">Preset not found:</td>
+<td name="">プリセットが見つかりません:</td>
 </tr>
 <tr>
-<td items="items">Repaired:</td>
-<td items="items">直しました:</td>
+<td items="">Repaired:</td>
+<td items="">直しました:</td>
 </tr>
 <tr>
 <td>Boil</td>
@@ -13017,14 +13145,14 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.indexes", "navigation.top", "navigation.footer", "navigation.instant", "toc.follow", "search.suggest", "search.highlight", "content.tabs.link"], "search": "assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u30b3\u30d4\u30fc\u3057\u307e\u3057\u305f", "clipboard.copy": "\u30af\u30ea\u30c3\u30d7\u30dc\u30fc\u30c9\u3078\u30b3\u30d4\u30fc", "search.result.more.one": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3082\u30461\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.more.other": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3042\u3068#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.none": "\u4f55\u3082\u898b\u3064\u304b\u308a\u307e\u305b\u3093\u3067\u3057\u305f", "search.result.one": "1\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.other": "#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.placeholder": "\u691c\u7d22\u30ad\u30fc\u30ef\u30fc\u30c9\u3092\u5165\u529b\u3057\u3066\u304f\u3060\u3055\u3044", "search.result.term.missing": "\u691c\u7d22\u306b\u542b\u307e\u308c\u306a\u3044", "select.version": "\u30d0\u30fc\u30b8\u30e7\u30f3\u5207\u308a\u66ff\u3048"}, "version": {"default": "latest", "provider": "mike"}}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.indexes", "navigation.top", "navigation.footer", "navigation.instant", "toc.follow", "search.suggest", "search.highlight", "content.tabs.link"], "search": "assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u30b3\u30d4\u30fc\u3057\u307e\u3057\u305f", "clipboard.copy": "\u30af\u30ea\u30c3\u30d7\u30dc\u30fc\u30c9\u3078\u30b3\u30d4\u30fc", "search.result.more.one": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3082\u30461\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.more.other": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3042\u3068#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.none": "\u4f55\u3082\u898b\u3064\u304b\u308a\u307e\u305b\u3093\u3067\u3057\u305f", "search.result.one": "1\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.other": "#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.placeholder": "\u691c\u7d22\u30ad\u30fc\u30ef\u30fc\u30c9\u3092\u5165\u529b\u3057\u3066\u304f\u3060\u3055\u3044", "search.result.term.missing": "\u691c\u7d22\u306b\u542b\u307e\u308c\u306a\u3044", "select.version": "\u30d0\u30fc\u30b8\u30e7\u30f3\u5207\u308a\u66ff\u3048"}, "version": {"default": "latest", "provider": "mike"}}</script>
     
     
-      <script src="assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="javascripts/dfdemo.js?v=cac9751f"></script>
       
-        <script src="javascripts/extra.js?v=df3d2f59"></script>
+        <script src="javascripts/extra.js?v=02839c2f"></script>
       
     
   

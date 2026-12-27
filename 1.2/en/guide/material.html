@@ -26,7 +26,7 @@
       
       
       <link rel="icon" href="../../assets/img/icon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -34,10 +34,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -60,7 +60,7 @@
     
       <link rel="stylesheet" href="../../stylesheets/extra.css?v=ab07f21c">
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -896,10 +896,21 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#rig-link-mouth-inside" class="md-nav__link">
+  <a href="#teeth-tongue-shadow" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Rig Link · Mouth Inside
+        Teeth · Tongue · Shadow
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mouths-made-with-the-previous-geometry-method" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mouths made with the previous (geometry) method
       
     </span>
   </a>
@@ -1884,10 +1895,21 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#rig-link-mouth-inside" class="md-nav__link">
+  <a href="#teeth-tongue-shadow" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Rig Link · Mouth Inside
+        Teeth · Tongue · Shadow
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mouths-made-with-the-previous-geometry-method" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mouths made with the previous (geometry) method
       
     </span>
   </a>
@@ -2314,17 +2336,32 @@
 <div class="ms-grid2">
 <figure class="ms-shot">
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/img/ui/panel_mouth.webp" data-desc-position="bottom"><img alt="Mouth panel" src="../assets/img/ui/panel_mouth.webp"></a></p>
-<figcaption>Material › Mouth</figcaption>
+<figcaption>Sidebar › Material › Manga Mouth</figcaption>
 </figure>
 <div>
-<p>An anime mouth: a flat card stuck to the face surface becomes the shape of the mouth itself. The inside of the mouth shows a throat, tongue and teeth with depth.</p>
-<p><strong>Shaping the mouth</strong></p>
-<p>There are no shape presets. <strong>The shape of the mouth card (mesh) is the shape of the mouth.</strong></p>
+<p>An anime mouth: put a mouth-shaped mesh on the face, and teeth, tongue and throat are drawn inside it with depth. The interior is drawn <strong>by the shader alone</strong>, so no extra meshes are needed behind it.</p>
+<p><strong>Making a mouth</strong></p>
+<ol>
+<li>Place a mouth-shaped flat mesh in front of the face, select it and click "Apply Manga Toon Mouth"</li>
+<li>Set the face object under "Face" and click "Snap to Face". The mouth follows the face surface</li>
+<li>Adjust the teeth, tongue and shadows in Properties › Material › Manga Toon Mouth</li>
+</ol>
+<p><strong>Mouth shape</strong></p>
+<p><strong>The shape of the mouth mesh is the shape of the mouth.</strong> The teeth and tongue never go outside it.</p>
 <ul>
-<li>Select the mouth object, enter Edit Mode and move the vertices to shape it (the mouth appears inside the UV square)</li>
-<li>To open or close the mouth, deform the mouth card itself (Edit Mode, shape keys, an armature, etc.). The teeth and tongue follow bones with "Rig Link" below</li>
-<li>Adjust the mouth cavity (depth, width, height) and the corners of the outline in "Mouth Shape" in the Sidebar</li>
+<li>Move the vertices in Edit Mode to shape it</li>
+<li>To open or close the mouth, deform the mesh itself (shape keys, an armature, etc.). The teeth and tongue stay in place, and you see more of them as it opens</li>
+<li>To move the teeth or tongue as well, add keyframes or drivers to their values</li>
 </ul>
+</div>
+</div>
+<h3 id="teeth-tongue-shadow">Teeth · Tongue · Shadow</h3>
+<div class="ms-grid2">
+<figure class="ms-shot">
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/img/ui/panel_mouth_paint.webp" data-desc-position="bottom"><img alt="Mouth material panel" src="../assets/img/ui/panel_mouth_paint.webp"></a></p>
+<figcaption>Properties › Material › Manga Toon Mouth</figcaption>
+</figure>
+<div>
 <table>
 <thead>
 <tr>
@@ -2334,45 +2371,46 @@
 </thead>
 <tbody>
 <tr>
-<td>Shape</td>
-<td>The mouth card mesh itself. Move its vertices in Edit Mode</td>
+<td>Upper Teeth / Lower Teeth</td>
+<td>On/off, height, arch, slant, bend, left/right, forward/back</td>
+</tr>
+<tr>
+<td>Teeth Shape</td>
+<td>Row width, depth curve, number of teeth, gaps, line width</td>
+</tr>
+<tr>
+<td>Teeth Thickness</td>
+<td>Thickness at the edge of the teeth, and its color</td>
+</tr>
+<tr>
+<td>Drop Shadow</td>
+<td>Lip shadow, shadow of the teeth, distance, softness, Camera Follow</td>
+</tr>
+<tr>
+<td>Tongue</td>
+<td>On/off, up/down, forward/back, width, thickness, length, color</td>
 </tr>
 <tr>
 <td>Inside</td>
-<td>Add or remove it with geometry. Depth, width and height of the cavity</td>
+<td>Interior color and depth; throat color, size and position</td>
 </tr>
 <tr>
-<td>Teeth</td>
-<td>Teeth Style (Solid, Square, Round, Jagged); height, width, position and rotation (forward/back, left/right, front) for the upper and lower teeth</td>
-</tr>
-<tr>
-<td>Placement</td>
-<td>Stick it to the face surface, show through the face with a mask</td>
-</tr>
-<tr>
-<td>Rig Link</td>
-<td>Move the teeth and tongue with bones (see "Rig Link · Mouth Inside" below)</td>
+<td>Shading</td>
+<td>Brightness, Light Shading, vertical and horizontal flip</td>
 </tr>
 </tbody>
 </table>
+<div class="admonition bubble">
+<p class="admonition-title">One solid strip of teeth</p>
+<p>Set <strong>Gap Width</strong> in Teeth Shape to 0 to remove the lines between the teeth.</p>
 </div>
 </div>
-<h3 id="rig-link-mouth-inside">Rig Link · Mouth Inside</h3>
-<div class="ms-rig3 ms-rig3-wide">
-<figure class="ms-rig-demo">
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../assets/img/ui/rig_mouth_demo.webp" data-desc-position="bottom"><img src="../../assets/img/ui/rig_mouth_demo.webp" alt="The jaw bone moves the mouth and teeth" style="border:3px solid var(--ms-ink)"></a></p>
-<figcaption>The upper teeth, lower teeth and tongue linked to bones, with the jaw bone opening and closing. It works with bones of any rig, such as Rigify or Auto-Rig Pro. The mouth card opens with a shape key driven by the jaw bone</figcaption>
-</figure>
-<figure class="ms-shot">
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/img/ui/rig_mouth.webp" data-desc-position="bottom"><img alt="Rig Link for the mouth inside" src="../assets/img/ui/rig_mouth.webp"></a></p>
-<figcaption>Properties › Material › Manga Toon Mouth › Rig Link</figcaption>
-</figure>
-<div>
-<p>Link the <strong>teeth and tongue</strong> inside the mouth to bones of your rig (or to objects) so they follow the jaw and tongue bones.</p>
-<p>The bones pass on their motion relative to the pose you had when you clicked "Set Current Pose as Rest". After linking, click it once with the mouth closed in a neutral pose.</p>
 </div>
-</div>
-<div class="ms-rig-table">
+<h3 id="mouths-made-with-the-previous-geometry-method">Mouths made with the previous (geometry) method</h3>
+<p>If a mouth has a Geometry Nodes interior, click <strong>Switch to Shader Mouth</strong> in the material panel to convert it. The colors are kept; the meshes behind the mouth, the teeth shape settings and the rig links of the teeth and tongue are removed.</p>
+<details class="note">
+<summary>Rig Link, if you keep the previous method</summary>
+<p>With the previous method, the teeth and tongue can be linked to bones of your rig (or to objects). Click "Set Current Pose as Rest" once with the mouth closed in a neutral pose.</p>
 <table>
 <thead>
 <tr>
@@ -2407,7 +2445,7 @@
 </tr>
 </tbody>
 </table>
-</div>
+</details>
 <p>See <a href="../spec/mtm.html">Material Reference › Manga Toon Mouth</a> for how each value changes the look.</p>
 
 
@@ -2526,14 +2564,14 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.indexes", "navigation.top", "navigation.footer", "navigation.instant", "toc.follow", "search.suggest", "search.highlight", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"default": "latest", "provider": "mike"}}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.indexes", "navigation.top", "navigation.footer", "navigation.instant", "toc.follow", "search.suggest", "search.highlight", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"default": "latest", "provider": "mike"}}</script>
     
     
-      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="../../javascripts/dfdemo.js?v=cac9751f"></script>
       
-        <script src="../../javascripts/extra.js?v=df3d2f59"></script>
+        <script src="../../javascripts/extra.js?v=02839c2f"></script>
       
     
   
